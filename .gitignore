@@ -1,0 +1,10 @@
+# Keep research data, workbooks, build files and local settings out by default.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/aggregate.py
+!/demo.py
+!/variants/
+!/variants/basic.py
+!/variants/kit_status.py
